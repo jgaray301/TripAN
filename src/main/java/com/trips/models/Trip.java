@@ -5,15 +5,18 @@ import java.util.Date;
 public class Trip {
 	
 	private Integer id;
-	private String nomTrip; 
-	private String descripcion; 
-	private double costp;
+	private String NomTrip;
+	private String descripcion;
+	private double costo;
 	private int calificacion;
-	private String imagen;
+	private String imagen = "no-image.png";
 	private String detalles;
 	private boolean activo;
 	private Date fecha;
 	private Integer idCategoria;
+	private Integer destacado;
+	
+	
 	public Integer getId() {
 		return id;
 	}
@@ -21,10 +24,10 @@ public class Trip {
 		this.id = id;
 	}
 	public String getNomTrip() {
-		return nomTrip;
+		return NomTrip;
 	}
 	public void setNomTrip(String nomTrip) {
-		this.nomTrip = nomTrip;
+		NomTrip = nomTrip;
 	}
 	public String getDescripcion() {
 		return descripcion;
@@ -32,11 +35,11 @@ public class Trip {
 	public void setDescripcion(String descripcion) {
 		this.descripcion = descripcion;
 	}
-	public double getCostp() {
-		return costp;
+	public double getCosto() {
+		return costo;
 	}
-	public void setCostp(double costp) {
-		this.costp = costp;
+	public void setCosto(double costo) {
+		this.costo = costo;
 	}
 	public int getCalificacion() {
 		return calificacion;
@@ -73,7 +76,15 @@ public class Trip {
 	}
 	public void setIdCategoria(Integer idCategoria) {
 		this.idCategoria = idCategoria;
-	} 
+	}
+	
+	public Integer getDestacado() {
+	    return destacado;
+	}
+
+	public void setDestacado(Integer destacado) {
+	    this.destacado = destacado;
+	}
 	
 
 }
